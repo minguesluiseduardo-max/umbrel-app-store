@@ -1,0 +1,23 @@
+manifestVersion: 1
+id: manga-house-suwayomi
+name: Suwayomi
+icon: https://avatars.githubusercontent.com/u/81182076?s=512&v=4
+category: media
+version: "2.4.2373"
+port: 14567
+tagline: Sua biblioteca de mangás no Umbrel
+description: >-
+  Suwayomi Server permite organizar, baixar e ler mangás de fontes compatíveis
+  por meio de uma interface web. Pacote comunitário não oficial para umbrelOS.
+developer: Suwayomi
+website: https://github.com/Suwayomi/Suwayomi-Server
+repo: https://github.com/Suwayomi/Suwayomi-Server
+support: https://github.com/Suwayomi/Suwayomi-Server/issues
+submitter: Minha Loja
+gallery: []
+releaseNotes: >-
+  Primeira versão do pacote comunitário. Utiliza a imagem estável oficial.
+dependencies: []
+path: ""
+defaultUsername: ""
+defaultPassword: ""
