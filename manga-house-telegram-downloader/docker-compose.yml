@@ -1,0 +1,19 @@
+version: '3.7'
+services:
+  app_proxy:
+    environment:
+      APP_HOST: manga-house-telegram-downloader_server_1
+      APP_PORT: 3000
+  server:
+    image: ghcr.io/botnick/telegram-media-downloader:3.20.1@sha256:0b63d79348f157ae10b534d82bd7f219d53c2f63a27a5cfa7963ad0a7c081a66
+    init: true
+    restart: on-failure
+    stop_grace_period: 60s
+    volumes:
+    - ${APP_DATA_DIR}/data:/app/data
+    environment:
+      TZ: America/Sao_Paulo
+      TRUST_PROXY: '1'
+      TGDL_SECURE_COOKIES: '0'
+      GOMEMLIMIT: 512MiB
+      TGDL_DOWNLOAD_THREADS: '4'

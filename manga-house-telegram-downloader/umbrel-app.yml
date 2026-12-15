@@ -1,0 +1,24 @@
+manifestVersion: 1
+id: manga-house-telegram-downloader
+name: Telegram Media Downloader
+tagline: Baixe e organize suas mídias do Telegram
+icon: https://cdn.simpleicons.org/telegram/26A5E4
+category: files
+version: 3.20.1
+port: 18099
+description: Arquive fotos, vídeos, áudios e documentos de conversas do Telegram às
+  quais você tem acesso. Inclui painel web, monitoramento e download de histórico.
+  Requer conta Telegram e credenciais de API.
+developer: botnick
+website: https://botnick.github.io/telegram-media-downloader/
+submitter: Minha Loja
+submission: https://github.com/botnick/telegram-media-downloader
+repo: https://github.com/botnick/telegram-media-downloader
+support: https://github.com/botnick/telegram-media-downloader/issues
+gallery: []
+releaseNotes: Pacote comunitário para Umbrel, com armazenamento persistente e proxy
+  de autenticação.
+dependencies: []
+path: ''
+defaultUsername: ''
+defaultPassword: ''
